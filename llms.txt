@@ -1,0 +1,50 @@
+# Geotechnique — Saint-Quentin
+
+> Geotechnical engineering services in Saint-Quentin, France.
+
+## Services
+- [Amelioration Sols](https://saint-quentin.geotechnique.biz/amelioration-sols/)
+- [Ancrages](https://saint-quentin.geotechnique.biz/ancrages/)
+- [Cbr Routier](https://saint-quentin.geotechnique.biz/cbr-routier/)
+- [Chaussee Rigide](https://saint-quentin.geotechnique.biz/chaussee-rigide/)
+- [Chaussee Souple](https://saint-quentin.geotechnique.biz/chaussee-souple/)
+- [Colonnes Ballastees](https://saint-quentin.geotechnique.biz/colonnes-ballastees/)
+- [Densite Cone Sable](https://saint-quentin.geotechnique.biz/densite-cone-sable/)
+- [Essai Cpt](https://saint-quentin.geotechnique.biz/essai-cpt/)
+- [Essai Plaque Charge](https://saint-quentin.geotechnique.biz/essai-plaque-charge/)
+- [Excavations](https://saint-quentin.geotechnique.biz/excavations/)
+- [Excavations Profondes](https://saint-quentin.geotechnique.biz/excavations-profondes/)
+- [Fondations](https://saint-quentin.geotechnique.biz/fondations/)
+- [Geophysique](https://saint-quentin.geotechnique.biz/geophysique/)
+- [Geotechnique Routiere](https://saint-quentin.geotechnique.biz/geotechnique-routiere/)
+- [Granulometrie](https://saint-quentin.geotechnique.biz/granulometrie/)
+- [Injections](https://saint-quentin.geotechnique.biz/injections/)
+- [Investigation](https://saint-quentin.geotechnique.biz/investigation/)
+- [Isolation Sismique](https://saint-quentin.geotechnique.biz/isolation-sismique/)
+- [Labo In Situ](https://saint-quentin.geotechnique.biz/labo-in-situ/)
+- [Laboratoire](https://saint-quentin.geotechnique.biz/laboratoire/)
+- [Limites Atterberg](https://saint-quentin.geotechnique.biz/limites-atterberg/)
+- [Liquefaction](https://saint-quentin.geotechnique.biz/liquefaction/)
+- [Masw](https://saint-quentin.geotechnique.biz/masw/)
+- [Microzonage Sismique](https://saint-quentin.geotechnique.biz/microzonage-sismique/)
+- [Permeabilite In Situ](https://saint-quentin.geotechnique.biz/permeabilite-in-situ/)
+- [Pieux](https://saint-quentin.geotechnique.biz/pieux/)
+- [Radiers](https://saint-quentin.geotechnique.biz/radiers/)
+- [Refraction Sismique](https://saint-quentin.geotechnique.biz/refraction-sismique/)
+- [Resistivite](https://saint-quentin.geotechnique.biz/resistivite/)
+- [Semelles](https://saint-quentin.geotechnique.biz/semelles/)
+- [Sismique](https://saint-quentin.geotechnique.biz/sismique/)
+- [Sondages Spt](https://saint-quentin.geotechnique.biz/sondages-spt/)
+- [Stabilite Talus](https://saint-quentin.geotechnique.biz/stabilite-talus/)
+- [Surveillance Excavations](https://saint-quentin.geotechnique.biz/surveillance-excavations/)
+- [Talus](https://saint-quentin.geotechnique.biz/talus/)
+- [Triaxial](https://saint-quentin.geotechnique.biz/triaxial/)
+- [Tunnels Sol Mou](https://saint-quentin.geotechnique.biz/tunnels-sol-mou/)
+- [Vibrocompactage](https://saint-quentin.geotechnique.biz/vibrocompactage/)
+
+## Contact
+- Website: https://saint-quentin.geotechnique.biz/
+
+## About
+This site provides geotechnical engineering services in Saint-Quentin, France.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
